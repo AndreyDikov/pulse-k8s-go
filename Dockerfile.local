@@ -1,0 +1,5 @@
+# Packaging for a prebuilt pair of static Linux binaries.
+FROM scratch
+COPY server load /
+USER 65532:65532
+ENTRYPOINT ["/server"]

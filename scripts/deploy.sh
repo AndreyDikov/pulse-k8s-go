@@ -8,7 +8,7 @@ fi
 kind export kubeconfig --name pulse-lab
 kubectl get nodes -o wide
 curl -fsSL --retry 3 https://github.com/kubernetes-sigs/metrics-server/releases/download/v0.7.2/components.yaml | sed '/- --secure-port=/a\        - --kubelet-insecure-tls' | kubectl apply -f -
-curl -fsSL --retry 3 https://raw.githubusercontent.com/kubernetes/ingress-nginx/controller-v1.13.3/deploy/static/provider/cloud/deploy.yaml | sed 's/type: LoadBalancer/type: ClusterIP/' | kubectl apply -f -
+curl -fsSL --retry 3 https://raw.githubusercontent.com/kubernetes/ingress-nginx/controller-v1.13.3/deploy/static/provider/cloud/deploy.yaml | sed 's/type: LoadBalancer/type: NodePort/' | kubectl apply -f -
 helm upgrade --install redis https://charts.bitnami.com/bitnami/redis-20.11.4.tgz -f k8s/redis.yaml
 helm upgrade --install monitor https://github.com/prometheus-community/helm-charts/releases/download/prometheus-27.32.0/prometheus-27.32.0.tgz -f monitoring/prom.yaml
 kubectl create configmap dashboards --from-file=monitoring/traffic.json --from-file=monitoring/anomalies.json --dry-run=client -o yaml | kubectl apply -f -

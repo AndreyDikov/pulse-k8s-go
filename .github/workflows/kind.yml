@@ -4,6 +4,9 @@ permissions:
   contents: read
 jobs:
   experiment:
+    defaults:
+      run:
+        shell: bash
     runs-on: ubuntu-24.04
     timeout-minutes: 25
     steps:
@@ -18,8 +21,10 @@ jobs:
           go mod tidy
           cp go.mod go.sum evidence/
           gofmt -w cmd internal
-          go vet ./...
+          go vet ./... &
+          vet=$!
           go test -race -v ./... | tee evidence/tests.log
+          wait "$vet"
       - name: Kind and Helm
         run: |
           curl -fsSL --retry 3 https://kind.sigs.k8s.io/dl/v0.29.0/kind-linux-amd64 -o kind-linux
