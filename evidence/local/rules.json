@@ -1,0 +1,1 @@
+{"status":"success","data":{"alerts":[{"labels":{"alertname":"PulseAnomalyBurst","severity":"warning"},"annotations":{"summary":"Более пяти аномалий RPS за минуту"},"state":"firing","activeAt":"2026-12-26T14:26:03.930668506Z","value":"8.711708905968743e+01"}]}}

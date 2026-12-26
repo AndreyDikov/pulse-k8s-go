@@ -1,0 +1,10 @@
+NAME                                         CPU(cores)   MEMORY(bytes)   
+grafana-685589c8b5-2dw82                     4m           93Mi            
+monitor-alertmanager-0                       2m           15Mi            
+monitor-prometheus-server-6c45587bc8-52cx6   15m          91Mi            
+pulse-646655f894-6jppr                       39m          6Mi             
+pulse-646655f894-m9q6s                       139m         8Mi             
+pulse-646655f894-qv6jv                       109m         8Mi             
+pulse-646655f894-vbzzz                       48m          7Mi             
+redis-master-f4589975c-7bctn                 97m          4Mi             
+steady                                       278m         14Mi            

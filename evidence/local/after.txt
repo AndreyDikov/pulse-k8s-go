@@ -1,0 +1,14 @@
+NAME                                             READY   STATUS      RESTARTS   AGE     IP            NODE                      NOMINATED NODE   READINESS GATES
+pod/grafana-685589c8b5-2dw82                     1/1     Running     0          6m39s   10.244.0.12   pulse-lab-control-plane   <none>           <none>
+pod/monitor-alertmanager-0                       1/1     Running     0          6m40s   10.244.0.11   pulse-lab-control-plane   <none>           <none>
+pod/monitor-prometheus-server-6c45587bc8-52cx6   1/1     Running     0          6m40s   10.244.0.10   pulse-lab-control-plane   <none>           <none>
+pod/peak                                         0/1     Completed   0          69s     10.244.0.21   pulse-lab-control-plane   <none>           <none>
+pod/pulse-646655f894-6jppr                       1/1     Running     0          5m59s   10.244.0.19   pulse-lab-control-plane   <none>           <none>
+pod/pulse-646655f894-fzpkb                       1/1     Running     0          4m59s   10.244.0.20   pulse-lab-control-plane   <none>           <none>
+pod/pulse-646655f894-m9q6s                       1/1     Running     0          6m29s   10.244.0.15   pulse-lab-control-plane   <none>           <none>
+pod/pulse-646655f894-qv6jv                       1/1     Running     0          6m29s   10.244.0.16   pulse-lab-control-plane   <none>           <none>
+pod/pulse-646655f894-vbzzz                       1/1     Running     0          5m59s   10.244.0.18   pulse-lab-control-plane   <none>           <none>
+pod/redis-master-f4589975c-7bctn                 1/1     Running     0          6m41s   10.244.0.9    pulse-lab-control-plane   <none>           <none>
+
+NAME                                        REFERENCE          TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+horizontalpodautoscaler.autoscaling/pulse   Deployment/pulse   cpu: 487%/70%   2         5         5          6m29s

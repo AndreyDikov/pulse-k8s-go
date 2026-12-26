@@ -1,0 +1,4 @@
+start=2026-12-26T14:30:10.975064351Z url=http://pulse:8080/analyze host= get=true target=500 seconds=20
+offset=0 elapsed=10.000 n=5000 failed=0 good_rps=500.00 avg_ms=0.310 p50_ms=0.202 p95_ms=0.539 p99_ms=1.920 max_ms=23.595 anomalies=0 hits=4999
+offset=10 elapsed=10.000 n=5000 failed=0 good_rps=500.00 avg_ms=0.241 p50_ms=0.201 p95_ms=0.404 p99_ms=1.006 max_ms=7.231 anomalies=0 hits=5000
+offset=-1 elapsed=19.999 n=10000 failed=0 good_rps=500.02 avg_ms=0.275 p50_ms=0.201 p95_ms=0.466 p99_ms=1.295 max_ms=23.595 anomalies=0 hits=9999

@@ -1,0 +1,295 @@
+2026-12-26T14:23:45Z
+pulse   Deployment/pulse   cpu: <unknown>/70%   2     5     0     10s
+pulse   2/2   2     2     11s
+error: metrics not available yet
+2026-12-26T14:23:55Z
+pulse   Deployment/pulse   cpu: <unknown>/70%   2     5     2     20s
+pulse   2/2   2     2     21s
+pulse-6f54b4cbd4-jnkqg   26m   7Mi   
+pulse-6f54b4cbd4-qt44q   19m   7Mi   
+2026-12-26T14:24:05Z
+pulse   Deployment/pulse   cpu: 104%/70%   2     5     2     30s
+pulse   2/2   2     2     31s
+pulse-6f54b4cbd4-jnkqg   26m   7Mi   
+pulse-6f54b4cbd4-qt44q   19m   7Mi   
+2026-12-26T14:24:15Z
+pulse   Deployment/pulse   cpu: 104%/70%   2     5     2     40s
+pulse   2/2   2     2     41s
+pulse-6f54b4cbd4-jnkqg   53m   7Mi   
+pulse-6f54b4cbd4-qt44q   53m   7Mi   
+2026-12-26T14:24:26Z
+pulse   Deployment/pulse   cpu: 212%/70%   2     5     2     51s
+pulse   4/4   4     4     52s
+pulse-6f54b4cbd4-jnkqg   54m   8Mi   
+pulse-6f54b4cbd4-qt44q   54m   7Mi   
+2026-12-26T14:24:36Z
+pulse   Deployment/pulse   cpu: 216%/70%   2     5     4     61s
+pulse   4/4   4     4     62s
+pulse-6f54b4cbd4-jnkqg   54m   8Mi   
+pulse-6f54b4cbd4-qt44q   54m   7Mi   
+2026-12-26T14:24:46Z
+pulse   Deployment/pulse   cpu: 216%/70%   2     5     4     71s
+pulse   4/4   4     4     72s
+pulse-6f54b4cbd4-7pjn2   30m   6Mi   
+pulse-6f54b4cbd4-jnkqg   35m   7Mi   
+pulse-6f54b4cbd4-qt44q   42m   8Mi   
+pulse-6f54b4cbd4-rlxjc   29m   7Mi   
+2026-12-26T14:24:56Z
+pulse   Deployment/pulse   cpu: 136%/70%   2     5     4     81s
+pulse   4/4   4     4     82s
+pulse-6f54b4cbd4-7pjn2   29m   7Mi   
+pulse-6f54b4cbd4-jnkqg   29m   7Mi   
+pulse-6f54b4cbd4-qt44q   29m   8Mi   
+pulse-6f54b4cbd4-rlxjc   29m   7Mi   
+2026-12-26T14:25:06Z
+pulse   Deployment/pulse   cpu: 116%/70%   2     5     4     91s
+pulse   4/4   4     4     92s
+pulse-6f54b4cbd4-7pjn2   29m   7Mi   
+pulse-6f54b4cbd4-jnkqg   29m   7Mi   
+pulse-6f54b4cbd4-qt44q   29m   8Mi   
+pulse-6f54b4cbd4-rlxjc   29m   7Mi   
+2026-12-26T14:25:16Z
+pulse   Deployment/pulse   cpu: 116%/70%   2     5     4     101s
+pulse   4/4   4     4     103s
+pulse-6f54b4cbd4-7pjn2   29m   7Mi   
+pulse-6f54b4cbd4-jnkqg   31m   8Mi   
+pulse-6f54b4cbd4-qt44q   31m   8Mi   
+pulse-6f54b4cbd4-rlxjc   29m   7Mi   
+2026-12-26T14:25:27Z
+pulse   Deployment/pulse   cpu: 120%/70%   2     5     4     112s
+pulse   5/5   5     5     113s
+pulse-6f54b4cbd4-7pjn2   31m   7Mi   
+pulse-6f54b4cbd4-jnkqg   30m   8Mi   
+pulse-6f54b4cbd4-qt44q   30m   8Mi   
+pulse-6f54b4cbd4-rlxjc   31m   7Mi   
+2026-12-26T14:25:37Z
+pulse   Deployment/pulse   cpu: 122%/70%   2     5     5     2m2s
+pulse   5/5   5     5     2m3s
+pulse-6f54b4cbd4-7pjn2   31m   7Mi   
+pulse-6f54b4cbd4-jnkqg   30m   8Mi   
+pulse-6f54b4cbd4-qt44q   30m   8Mi   
+pulse-6f54b4cbd4-rlxjc   31m   7Mi   
+2026-12-26T14:25:47Z
+pulse   Deployment/pulse   cpu: 122%/70%   2     5     5     2m12s
+pulse   5/5   5     5     2m13s
+pulse-6f54b4cbd4-7pjn2   24m   7Mi   
+pulse-6f54b4cbd4-jnkqg   26m   7Mi   
+pulse-6f54b4cbd4-mmscr   23m   7Mi   
+pulse-6f54b4cbd4-qt44q   30m   8Mi   
+pulse-6f54b4cbd4-rlxjc   26m   7Mi   
+2026-12-26T14:25:57Z
+pulse   Deployment/pulse   cpu: 103%/70%   2     5     5     2m22s
+pulse   5/5   5     5     2m23s
+pulse-6f54b4cbd4-7pjn2   22m   7Mi   
+pulse-6f54b4cbd4-jnkqg   22m   7Mi   
+pulse-6f54b4cbd4-mmscr   22m   7Mi   
+pulse-6f54b4cbd4-qt44q   23m   7Mi   
+pulse-6f54b4cbd4-rlxjc   22m   7Mi   
+2026-12-26T14:26:07Z
+pulse   Deployment/pulse   cpu: 88%/70%   2     5     5     2m32s
+pulse   5/5   5     5     2m33s
+pulse-6f54b4cbd4-7pjn2   22m   7Mi   
+pulse-6f54b4cbd4-jnkqg   22m   7Mi   
+pulse-6f54b4cbd4-mmscr   22m   7Mi   
+pulse-6f54b4cbd4-qt44q   23m   7Mi   
+pulse-6f54b4cbd4-rlxjc   22m   7Mi   
+2026-12-26T14:26:17Z
+pulse   Deployment/pulse   cpu: 88%/70%   2     5     5     2m42s
+pulse   5/5   5     5     2m44s
+pulse-6f54b4cbd4-7pjn2   24m   7Mi   
+pulse-6f54b4cbd4-jnkqg   23m   7Mi   
+pulse-6f54b4cbd4-mmscr   24m   7Mi   
+pulse-6f54b4cbd4-qt44q   23m   7Mi   
+pulse-6f54b4cbd4-rlxjc   24m   7Mi   
+2026-12-26T14:26:28Z
+pulse   Deployment/pulse   cpu: 94%/70%   2     5     5     2m53s
+pulse   5/5   5     5     2m54s
+pulse-6f54b4cbd4-7pjn2   24m   8Mi   
+pulse-6f54b4cbd4-jnkqg   24m   7Mi   
+pulse-6f54b4cbd4-mmscr   24m   7Mi   
+pulse-6f54b4cbd4-qt44q   24m   7Mi   
+pulse-6f54b4cbd4-rlxjc   24m   7Mi   
+2026-12-26T14:26:38Z
+pulse   Deployment/pulse   cpu: 96%/70%   2     5     5     3m3s
+pulse   5/5   5     5     3m4s
+pulse-6f54b4cbd4-7pjn2   24m   8Mi   
+pulse-6f54b4cbd4-jnkqg   24m   7Mi   
+pulse-6f54b4cbd4-mmscr   24m   7Mi   
+pulse-6f54b4cbd4-qt44q   24m   7Mi   
+pulse-6f54b4cbd4-rlxjc   24m   7Mi   
+2026-12-26T14:26:48Z
+pulse   Deployment/pulse   cpu: 96%/70%   2     5     5     3m13s
+pulse   5/5   5     5     3m14s
+pulse-6f54b4cbd4-7pjn2   24m   7Mi   
+pulse-6f54b4cbd4-jnkqg   24m   7Mi   
+pulse-6f54b4cbd4-mmscr   24m   7Mi   
+pulse-6f54b4cbd4-qt44q   25m   7Mi   
+pulse-6f54b4cbd4-rlxjc   24m   7Mi   
+2026-12-26T14:26:58Z
+pulse   Deployment/pulse   cpu: 96%/70%   2     5     5     3m23s
+pulse   5/5   5     5     3m24s
+pulse-6f54b4cbd4-7pjn2   23m   7Mi   
+pulse-6f54b4cbd4-jnkqg   22m   7Mi   
+pulse-6f54b4cbd4-mmscr   23m   7Mi   
+pulse-6f54b4cbd4-qt44q   23m   7Mi   
+pulse-6f54b4cbd4-rlxjc   24m   7Mi   
+2026-12-26T14:27:08Z
+pulse   Deployment/pulse   cpu: 92%/70%   2     5     5     3m33s
+pulse   5/5   5     5     3m35s
+pulse-6f54b4cbd4-7pjn2   23m   7Mi   
+pulse-6f54b4cbd4-jnkqg   22m   7Mi   
+pulse-6f54b4cbd4-mmscr   23m   7Mi   
+pulse-6f54b4cbd4-qt44q   23m   7Mi   
+pulse-6f54b4cbd4-rlxjc   24m   7Mi   
+2026-12-26T14:27:19Z
+pulse   Deployment/pulse   cpu: 92%/70%   2     5     5     3m44s
+pulse   5/5   5     5     3m45s
+pulse-6f54b4cbd4-7pjn2   28m   7Mi   
+pulse-6f54b4cbd4-jnkqg   27m   7Mi   
+pulse-6f54b4cbd4-mmscr   28m   7Mi   
+pulse-6f54b4cbd4-qt44q   27m   7Mi   
+pulse-6f54b4cbd4-rlxjc   24m   7Mi   
+2026-12-26T14:27:29Z
+pulse   Deployment/pulse   cpu: 107%/70%   2     5     5     3m54s
+pulse   5/5   5     5     3m55s
+pulse-6f54b4cbd4-7pjn2   26m   7Mi   
+pulse-6f54b4cbd4-jnkqg   27m   7Mi   
+pulse-6f54b4cbd4-mmscr   27m   7Mi   
+pulse-6f54b4cbd4-qt44q   27m   7Mi   
+pulse-6f54b4cbd4-rlxjc   26m   7Mi   
+2026-12-26T14:27:39Z
+pulse   Deployment/pulse   cpu: 106%/70%   2     5     5     4m4s
+pulse   5/5   5     5     4m5s
+pulse-6f54b4cbd4-7pjn2   29m   7Mi   
+pulse-6f54b4cbd4-jnkqg   27m   7Mi   
+pulse-6f54b4cbd4-mmscr   28m   7Mi   
+pulse-6f54b4cbd4-qt44q   29m   8Mi   
+pulse-6f54b4cbd4-rlxjc   28m   7Mi   
+2026-12-26T14:27:49Z
+pulse   Deployment/pulse   cpu: 106%/70%   2     5     5     4m14s
+pulse   5/5   5     5     4m15s
+pulse-6f54b4cbd4-7pjn2   29m   7Mi   
+pulse-6f54b4cbd4-jnkqg   27m   7Mi   
+pulse-6f54b4cbd4-mmscr   28m   7Mi   
+pulse-6f54b4cbd4-qt44q   29m   8Mi   
+pulse-6f54b4cbd4-rlxjc   28m   7Mi   
+2026-12-26T14:27:59Z
+pulse   Deployment/pulse   cpu: 112%/70%   2     5     5     4m25s
+pulse   5/5   5     5     4m26s
+pulse-6f54b4cbd4-7pjn2   26m   7Mi   
+pulse-6f54b4cbd4-jnkqg   27m   7Mi   
+pulse-6f54b4cbd4-mmscr   25m   7Mi   
+pulse-6f54b4cbd4-qt44q   26m   7Mi   
+pulse-6f54b4cbd4-rlxjc   25m   7Mi   
+2026-12-26T14:28:10Z
+pulse   Deployment/pulse   cpu: 103%/70%   2     5     5     4m35s
+pulse   5/5   5     5     4m36s
+pulse-6f54b4cbd4-7pjn2   26m   7Mi   
+pulse-6f54b4cbd4-jnkqg   26m   8Mi   
+pulse-6f54b4cbd4-mmscr   27m   7Mi   
+pulse-6f54b4cbd4-qt44q   26m   7Mi   
+pulse-6f54b4cbd4-rlxjc   26m   7Mi   
+2026-12-26T14:28:20Z
+pulse   Deployment/pulse   cpu: 103%/70%   2     5     5     4m45s
+pulse   5/5   5     5     4m46s
+pulse-6f54b4cbd4-7pjn2   26m   7Mi   
+pulse-6f54b4cbd4-jnkqg   26m   8Mi   
+pulse-6f54b4cbd4-mmscr   27m   7Mi   
+pulse-6f54b4cbd4-qt44q   26m   7Mi   
+pulse-6f54b4cbd4-rlxjc   26m   7Mi   
+2026-12-26T14:28:30Z
+pulse   Deployment/pulse   cpu: 104%/70%   2     5     5     4m55s
+pulse   5/5   5     5     4m56s
+pulse-6f54b4cbd4-7pjn2   24m   7Mi   
+pulse-6f54b4cbd4-jnkqg   24m   7Mi   
+pulse-6f54b4cbd4-mmscr   24m   7Mi   
+pulse-6f54b4cbd4-qt44q   24m   7Mi   
+pulse-6f54b4cbd4-rlxjc   23m   7Mi   
+2026-12-26T14:28:40Z
+pulse   Deployment/pulse   cpu: 95%/70%   2     5     5     5m5s
+pulse   5/5   5     5     5m6s
+pulse-6f54b4cbd4-7pjn2   24m   7Mi   
+pulse-6f54b4cbd4-jnkqg   23m   7Mi   
+pulse-6f54b4cbd4-mmscr   23m   7Mi   
+pulse-6f54b4cbd4-qt44q   24m   8Mi   
+pulse-6f54b4cbd4-rlxjc   23m   7Mi   
+2026-12-26T14:28:50Z
+pulse   Deployment/pulse   cpu: 93%/70%   2     5     5     5m15s
+pulse   5/5   5     5     5m17s
+pulse-6f54b4cbd4-7pjn2   24m   7Mi   
+pulse-6f54b4cbd4-jnkqg   23m   7Mi   
+pulse-6f54b4cbd4-mmscr   23m   7Mi   
+pulse-6f54b4cbd4-qt44q   24m   8Mi   
+pulse-6f54b4cbd4-rlxjc   23m   7Mi   
+2026-12-26T14:29:01Z
+pulse   Deployment/pulse   cpu: 93%/70%   2     5     5     5m26s
+pulse   5/5   5     5     5m27s
+pulse-6f54b4cbd4-7pjn2   25m   7Mi   
+pulse-6f54b4cbd4-jnkqg   25m   7Mi   
+pulse-6f54b4cbd4-mmscr   27m   7Mi   
+pulse-6f54b4cbd4-qt44q   26m   7Mi   
+pulse-6f54b4cbd4-rlxjc   24m   7Mi   
+2026-12-26T14:29:11Z
+pulse   Deployment/pulse   cpu: 101%/70%   2     5     5     5m36s
+pulse   5/5   5     5     5m37s
+pulse-6f54b4cbd4-7pjn2   49m   7Mi   
+pulse-6f54b4cbd4-jnkqg   42m   8Mi   
+pulse-6f54b4cbd4-mmscr   49m   7Mi   
+pulse-6f54b4cbd4-qt44q   49m   7Mi   
+pulse-6f54b4cbd4-rlxjc   35m   8Mi   
+2026-12-26T14:29:21Z
+pulse   Deployment/pulse   cpu: 179%/70%   2     5     5     5m46s
+pulse   5/5   5     5     5m47s
+pulse-6f54b4cbd4-7pjn2   49m   7Mi   
+pulse-6f54b4cbd4-jnkqg   42m   8Mi   
+pulse-6f54b4cbd4-mmscr   49m   7Mi   
+pulse-6f54b4cbd4-qt44q   49m   7Mi   
+pulse-6f54b4cbd4-rlxjc   35m   8Mi   
+2026-12-26T14:29:31Z
+pulse   Deployment/pulse   cpu: 179%/70%   2     5     5     5m56s
+pulse   5/5   5     5     5m57s
+pulse-6f54b4cbd4-7pjn2   49m   7Mi   
+pulse-6f54b4cbd4-jnkqg   51m   8Mi   
+pulse-6f54b4cbd4-mmscr   50m   7Mi   
+pulse-6f54b4cbd4-qt44q   51m   8Mi   
+pulse-6f54b4cbd4-rlxjc   49m   7Mi   
+2026-12-26T14:29:42Z
+pulse   Deployment/pulse   cpu: 200%/70%   2     5     5     6m7s
+pulse   5/5   5     5     6m8s
+pulse-6f54b4cbd4-7pjn2   51m   7Mi   
+pulse-6f54b4cbd4-jnkqg   53m   7Mi   
+pulse-6f54b4cbd4-mmscr   53m   8Mi   
+pulse-6f54b4cbd4-qt44q   53m   8Mi   
+pulse-6f54b4cbd4-rlxjc   52m   8Mi   
+2026-12-26T14:29:52Z
+pulse   Deployment/pulse   cpu: 209%/70%   2     5     5     6m17s
+pulse   5/5   5     5     6m18s
+pulse-6f54b4cbd4-7pjn2   51m   7Mi   
+pulse-6f54b4cbd4-jnkqg   53m   7Mi   
+pulse-6f54b4cbd4-mmscr   53m   8Mi   
+pulse-6f54b4cbd4-qt44q   53m   8Mi   
+pulse-6f54b4cbd4-rlxjc   52m   8Mi   
+2026-12-26T14:30:02Z
+pulse   Deployment/pulse   cpu: 209%/70%   2     5     5     6m27s
+pulse   5/5   5     5     6m28s
+pulse-6f54b4cbd4-7pjn2   54m   7Mi   
+pulse-6f54b4cbd4-jnkqg   53m   8Mi   
+pulse-6f54b4cbd4-mmscr   43m   8Mi   
+pulse-6f54b4cbd4-qt44q   53m   8Mi   
+pulse-6f54b4cbd4-rlxjc   54m   8Mi   
+2026-12-26T14:30:12Z
+pulse   Deployment/pulse   cpu: 205%/70%   2     5     5     6m37s
+pulse   5/5   5     5     6m38s
+pulse-6f54b4cbd4-7pjn2   35m   8Mi   
+pulse-6f54b4cbd4-jnkqg   3m    8Mi   
+pulse-6f54b4cbd4-mmscr   22m   8Mi   
+pulse-6f54b4cbd4-qt44q   43m   8Mi   
+pulse-6f54b4cbd4-rlxjc   39m   8Mi   
+2026-12-26T14:30:22Z
+pulse   Deployment/pulse   cpu: 113%/70%   2     5     5     6m47s
+pulse   5/5   5     5     6m48s
+pulse-6f54b4cbd4-7pjn2   35m   8Mi   
+pulse-6f54b4cbd4-jnkqg   3m    8Mi   
+pulse-6f54b4cbd4-mmscr   22m   8Mi   
+pulse-6f54b4cbd4-qt44q   43m   8Mi   
+pulse-6f54b4cbd4-rlxjc   39m   8Mi   

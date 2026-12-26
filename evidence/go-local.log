@@ -1,0 +1,13 @@
+?   	pulse/cmd/load	[no test files]
+=== RUN   TestInput
+--- PASS: TestInput (0.00s)
+PASS
+ok  	pulse/cmd/server	0.009s
+=== RUN   TestBoundary
+--- PASS: TestBoundary (0.00s)
+=== RUN   TestSynthetic
+    window_test.go:81: comparison only: |z|>3 TP=206 FP=25 FN=4 precision=89.177% recall=98.095%
+    window_test.go:82: seed=42 n=10000 TP=210 FP=197 TN=9593 FN=0 FPR=2.012% precision=51.597% recall=100.000% accuracy=98.030% hit10=96.530% MAPE=3.544%
+--- PASS: TestSynthetic (0.00s)
+PASS
+ok  	pulse/internal/analytics	0.011s

@@ -6,3 +6,5 @@
 .kube/
 *.tgz
 *.tmp
+__pycache__/
+*.pyc

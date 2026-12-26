@@ -1,0 +1,8 @@
+start=2026-12-26T14:31:13.544180452Z url=http://ingress-nginx-controller.ingress-nginx.svc.cluster.local/analyze host=pulse.local get=false target=1200 seconds=60
+offset=0 elapsed=10.000 n=12000 failed=0 good_rps=1200.00 avg_ms=0.997 p50_ms=0.723 p95_ms=2.345 p99_ms=3.139 max_ms=7.321 anomalies=60 hits=0
+offset=10 elapsed=10.000 n=12000 failed=0 good_rps=1200.00 avg_ms=1.037 p50_ms=0.779 p95_ms=2.345 p99_ms=3.154 max_ms=11.403 anomalies=60 hits=0
+offset=20 elapsed=10.000 n=12000 failed=0 good_rps=1200.00 avg_ms=1.070 p50_ms=0.710 p95_ms=2.580 p99_ms=3.451 max_ms=7.479 anomalies=60 hits=0
+offset=30 elapsed=10.000 n=12000 failed=0 good_rps=1200.00 avg_ms=1.032 p50_ms=0.741 p95_ms=2.412 p99_ms=3.115 max_ms=5.920 anomalies=60 hits=0
+offset=40 elapsed=10.000 n=12000 failed=0 good_rps=1200.00 avg_ms=0.983 p50_ms=0.819 p95_ms=1.976 p99_ms=2.717 max_ms=6.200 anomalies=60 hits=0
+offset=50 elapsed=10.000 n=12000 failed=0 good_rps=1200.00 avg_ms=1.055 p50_ms=0.728 p95_ms=2.486 p99_ms=3.359 max_ms=9.358 anomalies=60 hits=0
+offset=-1 elapsed=60.001 n=72000 failed=0 good_rps=1199.99 avg_ms=1.029 p50_ms=0.754 p95_ms=2.383 p99_ms=3.188 max_ms=11.403 anomalies=360 hits=0

@@ -1,0 +1,5 @@
+configmap/pulse unchanged (server dry run)
+deployment.apps/pulse configured (server dry run)
+service/pulse unchanged (server dry run)
+ingress.networking.k8s.io/pulse unchanged (server dry run)
+horizontalpodautoscaler.autoscaling/pulse unchanged (server dry run)

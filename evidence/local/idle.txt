@@ -1,0 +1,4 @@
+NAME    REFERENCE          TARGETS       MINPODS   MAXPODS   REPLICAS   AGE
+pulse   Deployment/pulse   cpu: 6%/70%   2         5         2          8m42s
+NAME    READY   UP-TO-DATE   AVAILABLE   AGE
+pulse   2/2     2            2           8m42s

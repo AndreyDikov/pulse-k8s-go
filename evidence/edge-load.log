@@ -1,0 +1,8 @@
+start=2026-12-26T14:16:09.2367449Z url=http://pulse:8080/analyze host= get=false target=1200 seconds=60
+offset=0 elapsed=10.000 n=12000 failed=0 good_rps=1200.00 avg_ms=0.923 p50_ms=0.565 p95_ms=1.403 p99_ms=11.199 max_ms=65.256 anomalies=60 hits=0
+offset=10 elapsed=10.000 n=12000 failed=0 good_rps=1200.00 avg_ms=0.779 p50_ms=0.581 p95_ms=1.427 p99_ms=5.121 max_ms=23.465 anomalies=60 hits=0
+offset=20 elapsed=10.000 n=12000 failed=0 good_rps=1200.00 avg_ms=1.624 p50_ms=0.615 p95_ms=2.728 p99_ms=30.894 max_ms=68.768 anomalies=62 hits=0
+offset=30 elapsed=10.000 n=12000 failed=0 good_rps=1200.00 avg_ms=3.865 p50_ms=0.663 p95_ms=29.053 p99_ms=58.489 max_ms=75.473 anomalies=74 hits=0
+offset=40 elapsed=10.000 n=12000 failed=0 good_rps=1200.00 avg_ms=0.896 p50_ms=0.585 p95_ms=1.518 p99_ms=10.567 max_ms=31.254 anomalies=62 hits=0
+offset=50 elapsed=10.000 n=12000 failed=0 good_rps=1200.00 avg_ms=6.330 p50_ms=0.874 p95_ms=40.322 p99_ms=63.533 max_ms=89.868 anomalies=81 hits=0
+offset=-1 elapsed=60.000 n=72000 failed=0 good_rps=1200.00 avg_ms=2.403 p50_ms=0.619 p95_ms=10.813 p99_ms=47.493 max_ms=89.868 anomalies=399 hits=0

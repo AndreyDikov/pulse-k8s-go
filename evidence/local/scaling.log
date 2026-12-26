@@ -1,0 +1,90 @@
+2026-12-26T14:25:54.6252303Z
+pulse   Deployment/pulse   cpu: <unknown>/70%   2     5     0     2s
+pulse   2/2   2     2     2s
+2026-12-26T14:26:04.8343657Z
+pulse   Deployment/pulse   cpu: <unknown>/70%   2     5     0     12s
+pulse   2/2   2     2     13s
+2026-12-26T14:26:15.0573472Z
+pulse   Deployment/pulse   cpu: <unknown>/70%   2     5     2     23s
+pulse   2/2   2     2     23s
+2026-12-26T14:26:25.3200752Z
+pulse   Deployment/pulse   cpu: 304%/70%   2     5     2     33s
+pulse   4/4   4     4     33s
+2026-12-26T14:26:35.5339955Z
+pulse   Deployment/pulse   cpu: 304%/70%   2     5     2     43s
+pulse   4/4   4     4     43s
+2026-12-26T14:26:45.7454158Z
+pulse   Deployment/pulse   cpu: 478%/70%   2     5     4     53s
+pulse   4/4   4     4     53s
+2026-12-26T14:26:55.9537229Z
+pulse   Deployment/pulse   cpu: 394%/70%   2     5     4     64s
+pulse   4/4   4     4     64s
+2026-12-26T14:27:06.1629853Z
+pulse   Deployment/pulse   cpu: 394%/70%   2     5     4     74s
+pulse   4/4   4     4     74s
+2026-12-26T14:27:16.3740159Z
+pulse   Deployment/pulse   cpu: 290%/70%   2     5     4     84s
+pulse   4/4   4     4     84s
+2026-12-26T14:27:26.6357630Z
+pulse   Deployment/pulse   cpu: 289%/70%   2     5     4     94s
+pulse   5/5   5     5     94s
+2026-12-26T14:27:36.8796902Z
+pulse   Deployment/pulse   cpu: 289%/70%   2     5     4     104s
+pulse   5/5   5     5     105s
+2026-12-26T14:27:47.0962274Z
+pulse   Deployment/pulse   cpu: 296%/70%   2     5     5     115s
+pulse   5/5   5     5     115s
+2026-12-26T14:27:57.2932901Z
+pulse   Deployment/pulse   cpu: 280%/70%   2     5     5     2m5s
+pulse   5/5   5     5     2m5s
+2026-12-26T14:28:07.5085536Z
+pulse   Deployment/pulse   cpu: 244%/70%   2     5     5     2m15s
+pulse   5/5   5     5     2m15s
+2026-12-26T14:28:17.7080542Z
+pulse   Deployment/pulse   cpu: 244%/70%   2     5     5     2m25s
+pulse   5/5   5     5     2m25s
+2026-12-26T14:28:27.9335972Z
+pulse   Deployment/pulse   cpu: 243%/70%   2     5     5     2m36s
+pulse   5/5   5     5     2m36s
+2026-12-26T14:28:38.1218844Z
+pulse   Deployment/pulse   cpu: 239%/70%   2     5     5     2m46s
+pulse   5/5   5     5     2m46s
+2026-12-26T14:28:48.3198326Z
+pulse   Deployment/pulse   cpu: 239%/70%   2     5     5     2m56s
+pulse   5/5   5     5     2m56s
+2026-12-26T14:28:58.5366964Z
+pulse   Deployment/pulse   cpu: 221%/70%   2     5     5     3m6s
+pulse   5/5   5     5     3m6s
+2026-12-26T14:29:08.7262616Z
+pulse   Deployment/pulse   cpu: 222%/70%   2     5     5     3m16s
+pulse   5/5   5     5     3m16s
+2026-12-26T14:29:18.9569452Z
+pulse   Deployment/pulse   cpu: 222%/70%   2     5     5     3m27s
+pulse   5/5   5     5     3m27s
+2026-12-26T14:29:29.1997793Z
+pulse   Deployment/pulse   cpu: 223%/70%   2     5     5     3m37s
+pulse   5/5   5     5     3m37s
+2026-12-26T14:29:39.3983665Z
+pulse   Deployment/pulse   cpu: 222%/70%   2     5     5     3m47s
+pulse   5/5   5     5     3m47s
+2026-12-26T14:29:49.6142648Z
+pulse   Deployment/pulse   cpu: 222%/70%   2     5     5     3m57s
+pulse   5/5   5     5     3m57s
+2026-12-26T14:29:59.8279231Z
+pulse   Deployment/pulse   cpu: 232%/70%   2     5     5     4m7s
+pulse   5/5   5     5     4m8s
+2026-12-26T14:30:10.0838391Z
+pulse   Deployment/pulse   cpu: 235%/70%   2     5     5     4m18s
+pulse   5/5   5     5     4m18s
+2026-12-26T14:30:20.3161779Z
+pulse   Deployment/pulse   cpu: 235%/70%   2     5     5     4m28s
+pulse   5/5   5     5     4m28s
+2026-12-26T14:30:30.5532926Z
+pulse   Deployment/pulse   cpu: 246%/70%   2     5     5     4m38s
+pulse   5/5   5     5     4m38s
+2026-12-26T14:30:40.7547752Z
+pulse   Deployment/pulse   cpu: 240%/70%   2     5     5     4m48s
+pulse   5/5   5     5     4m48s
+2026-12-26T14:30:50.9707436Z
+pulse   Deployment/pulse   cpu: 240%/70%   2     5     5     4m59s
+pulse   5/5   5     5     4m59s

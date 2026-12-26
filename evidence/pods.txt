@@ -1,0 +1,11 @@
+NAME                                         READY   STATUS        RESTARTS   AGE     IP            NODE                      NOMINATED NODE   READINESS GATES
+grafana-685589c8b5-2qt89                     1/1     Running       0          6m53s   10.244.0.11   pulse-lab-control-plane   <none>           <none>
+monitor-alertmanager-0                       1/1     Running       0          6m54s   10.244.0.10   pulse-lab-control-plane   <none>           <none>
+monitor-prometheus-server-6c45587bc8-xsljm   1/1     Running       0          6m54s   10.244.0.9    pulse-lab-control-plane   <none>           <none>
+peak                                         0/1     Terminating   0          61s     10.244.0.21   pulse-lab-control-plane   <none>           <none>
+pulse-6f54b4cbd4-7pjn2                       1/1     Running       0          5m28s   10.244.0.19   pulse-lab-control-plane   <none>           <none>
+pulse-6f54b4cbd4-jnkqg                       1/1     Running       0          6m13s   10.244.0.15   pulse-lab-control-plane   <none>           <none>
+pulse-6f54b4cbd4-mmscr                       1/1     Running       0          4m28s   10.244.0.20   pulse-lab-control-plane   <none>           <none>
+pulse-6f54b4cbd4-qt44q                       1/1     Running       0          6m13s   10.244.0.16   pulse-lab-control-plane   <none>           <none>
+pulse-6f54b4cbd4-rlxjc                       1/1     Running       0          5m28s   10.244.0.18   pulse-lab-control-plane   <none>           <none>
+redis-master-f4589975c-dcq2w                 1/1     Running       0          6m56s   10.244.0.8    pulse-lab-control-plane   <none>           <none>

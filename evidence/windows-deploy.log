@@ -1,0 +1,254 @@
+Set kubectl context to "kind-pulse-lab"
+NAME                      STATUS   ROLES           AGE    VERSION   INTERNAL-IP   EXTERNAL-IP   OS-IMAGE                         KERNEL-VERSION                     CONTAINER-RUNTIME
+pulse-lab-control-plane   Ready    control-plane   115s   v1.33.1   172.20.0.2    <none>        Debian GNU/Linux 12 (bookworm)   6.6.87.2-microsoft-standard-WSL2   containerd://2.1.1
+image_bytes=6479425
+docker.io/library/pulse:v1              	saved	
+application/vnd.oci.image.manifest.v1+json sha256:637ed3617e06cb5477342f30c4f9bc785cdedb9d42231deb356cd533a4c882f3
+Importing	elapsed: 53.1s	total:   0.0 B	(0.0 B/s)	
+docker.io/library/pulse:v1              	saved	
+docker.io/library/redis:7.4 alpine      	saved	
+application/vnd.oci.image.manifest.v1+json sha256:637ed3617e06cb5477342f30c4f9bc785cdedb9d42231deb356cd533a4c882f3
+application/vnd.oci.image.manifest.v1+json sha256:e4ee3e03ce8f75471f40937a7c6b2b0e500390b6812fcdf5cb32c01295ded446
+Importing	elapsed: 53.1s	total:   0.0 B	(0.0 B/s)	
+docker.io/library/pulse:v1              	saved	
+docker.io/library/redis:7.4 alpine      	saved	
+docker.io/grafana/grafana:12.1.1        	saved	
+application/vnd.oci.image.manifest.v1+json sha256:637ed3617e06cb5477342f30c4f9bc785cdedb9d42231deb356cd533a4c882f3
+application/vnd.oci.image.manifest.v1+json sha256:e4ee3e03ce8f75471f40937a7c6b2b0e500390b6812fcdf5cb32c01295ded446
+application/vnd.docker.distribution.manifest.v2+json sha256:5749a0e982878aedaa2d320ed14d3bdce7a040a938f482258670009d419a597f
+Importing	elapsed: 53.1s	total:   0.0 B	(0.0 B/s)	
+docker.io/library/pulse:v1              	saved	
+docker.io/library/redis:7.4 alpine      	saved	
+docker.io/grafana/grafana:12.1.1        	saved	
+docker.io/prom/prometheus:v3.5.0        	saved	
+application/vnd.oci.image.manifest.v1+json sha256:637ed3617e06cb5477342f30c4f9bc785cdedb9d42231deb356cd533a4c882f3
+application/vnd.oci.image.manifest.v1+json sha256:e4ee3e03ce8f75471f40937a7c6b2b0e500390b6812fcdf5cb32c01295ded446
+application/vnd.docker.distribution.manifest.v2+json sha256:5749a0e982878aedaa2d320ed14d3bdce7a040a938f482258670009d419a597f
+application/vnd.docker.distribution.manifest.v2+json sha256:8672a850efe2f9874702406c8318704edb363587f8c2ca88586b4c8fdb5cea24
+Importing	elapsed: 53.1s	total:   0.0 B	(0.0 B/s)	
+docker.io/library/pulse:v1              	saved	
+docker.io/library/redis:7.4 alpine      	saved	
+docker.io/grafana/grafana:12.1.1        	saved	
+docker.io/prom/prometheus:v3.5.0        	saved	
+docker.io/prom/alertmanager:v0.28.1     	saved	
+application/vnd.oci.image.manifest.v1+json sha256:637ed3617e06cb5477342f30c4f9bc785cdedb9d42231deb356cd533a4c882f3
+application/vnd.oci.image.manifest.v1+json sha256:e4ee3e03ce8f75471f40937a7c6b2b0e500390b6812fcdf5cb32c01295ded446
+application/vnd.docker.distribution.manifest.v2+json sha256:5749a0e982878aedaa2d320ed14d3bdce7a040a938f482258670009d419a597f
+application/vnd.docker.distribution.manifest.v2+json sha256:8672a850efe2f9874702406c8318704edb363587f8c2ca88586b4c8fdb5cea24
+application/vnd.docker.distribution.manifest.v2+json sha256:220da6995a919b9ee6e0d3da7ca5f09802f3088007af56be22160314d2485b54
+Importing	elapsed: 53.1s	total:   0.0 B	(0.0 B/s)	
+docker.io/library/pulse:v1              	saved	
+docker.io/library/redis:7.4 alpine      	saved	
+docker.io/grafana/grafana:12.1.1        	saved	
+docker.io/prom/prometheus:v3.5.0        	saved	
+docker.io/prom/alertmanager:v0.28.1     	saved	
+registry.k8s.io/metrics server/metrics s	saved	
+application/vnd.oci.image.manifest.v1+json sha256:637ed3617e06cb5477342f30c4f9bc785cdedb9d42231deb356cd533a4c882f3
+application/vnd.oci.image.manifest.v1+json sha256:e4ee3e03ce8f75471f40937a7c6b2b0e500390b6812fcdf5cb32c01295ded446
+application/vnd.docker.distribution.manifest.v2+json sha256:5749a0e982878aedaa2d320ed14d3bdce7a040a938f482258670009d419a597f
+application/vnd.docker.distribution.manifest.v2+json sha256:8672a850efe2f9874702406c8318704edb363587f8c2ca88586b4c8fdb5cea24
+application/vnd.docker.distribution.manifest.v2+json sha256:220da6995a919b9ee6e0d3da7ca5f09802f3088007af56be22160314d2485b54
+application/vnd.docker.distribution.manifest.v2+json sha256:78e46b57096ec75e302fbc853e36359555df5c827bb009ecfe66f97474cc2a5a
+Importing	elapsed: 53.1s	total:   0.0 B	(0.0 B/s)	
+docker.io/library/pulse:v1              	saved	
+docker.io/library/redis:7.4 alpine      	saved	
+docker.io/grafana/grafana:12.1.1        	saved	
+docker.io/prom/prometheus:v3.5.0        	saved	
+docker.io/prom/alertmanager:v0.28.1     	saved	
+registry.k8s.io/metrics server/metrics s	saved	
+registry.k8s.io/ingress nginx/controller	saved	
+application/vnd.oci.image.manifest.v1+json sha256:637ed3617e06cb5477342f30c4f9bc785cdedb9d42231deb356cd533a4c882f3
+application/vnd.oci.image.manifest.v1+json sha256:e4ee3e03ce8f75471f40937a7c6b2b0e500390b6812fcdf5cb32c01295ded446
+application/vnd.docker.distribution.manifest.v2+json sha256:5749a0e982878aedaa2d320ed14d3bdce7a040a938f482258670009d419a597f
+application/vnd.docker.distribution.manifest.v2+json sha256:8672a850efe2f9874702406c8318704edb363587f8c2ca88586b4c8fdb5cea24
+application/vnd.docker.distribution.manifest.v2+json sha256:220da6995a919b9ee6e0d3da7ca5f09802f3088007af56be22160314d2485b54
+application/vnd.docker.distribution.manifest.v2+json sha256:78e46b57096ec75e302fbc853e36359555df5c827bb009ecfe66f97474cc2a5a
+application/vnd.oci.image.manifest.v1+json sha256:7b4073fc95e078d863c0b0b08deb72e01d2cf629e2156822bcd394fc2bcd8e83
+Importing	elapsed: 53.1s	total:   0.0 B	(0.0 B/s)	
+docker.io/library/pulse:v1              	saved	
+docker.io/library/redis:7.4 alpine      	saved	
+docker.io/grafana/grafana:12.1.1        	saved	
+docker.io/prom/prometheus:v3.5.0        	saved	
+docker.io/prom/alertmanager:v0.28.1     	saved	
+registry.k8s.io/metrics server/metrics s	saved	
+registry.k8s.io/ingress nginx/controller	saved	
+registry.k8s.io/ingress nginx/kube webho	saved	
+application/vnd.oci.image.manifest.v1+json sha256:637ed3617e06cb5477342f30c4f9bc785cdedb9d42231deb356cd533a4c882f3
+application/vnd.oci.image.manifest.v1+json sha256:e4ee3e03ce8f75471f40937a7c6b2b0e500390b6812fcdf5cb32c01295ded446
+application/vnd.docker.distribution.manifest.v2+json sha256:5749a0e982878aedaa2d320ed14d3bdce7a040a938f482258670009d419a597f
+application/vnd.docker.distribution.manifest.v2+json sha256:8672a850efe2f9874702406c8318704edb363587f8c2ca88586b4c8fdb5cea24
+application/vnd.docker.distribution.manifest.v2+json sha256:220da6995a919b9ee6e0d3da7ca5f09802f3088007af56be22160314d2485b54
+application/vnd.docker.distribution.manifest.v2+json sha256:78e46b57096ec75e302fbc853e36359555df5c827bb009ecfe66f97474cc2a5a
+application/vnd.oci.image.manifest.v1+json sha256:7b4073fc95e078d863c0b0b08deb72e01d2cf629e2156822bcd394fc2bcd8e83
+application/vnd.oci.image.manifest.v1+json sha256:603a4996fc2ece451c708708e2881a855991cda47ddca5a4458b69a04f48d7f2
+Importing	elapsed: 53.1s	total:   0.0 B	(0.0 B/s)	
+serviceaccount/metrics-server created
+clusterrole.rbac.authorization.k8s.io/system:aggregated-metrics-reader created
+clusterrole.rbac.authorization.k8s.io/system:metrics-server created
+rolebinding.rbac.authorization.k8s.io/metrics-server-auth-reader created
+clusterrolebinding.rbac.authorization.k8s.io/metrics-server:system:auth-delegator created
+clusterrolebinding.rbac.authorization.k8s.io/system:metrics-server created
+service/metrics-server created
+deployment.apps/metrics-server created
+apiservice.apiregistration.k8s.io/v1beta1.metrics.k8s.io created
+namespace/ingress-nginx created
+serviceaccount/ingress-nginx created
+serviceaccount/ingress-nginx-admission created
+role.rbac.authorization.k8s.io/ingress-nginx created
+role.rbac.authorization.k8s.io/ingress-nginx-admission created
+clusterrole.rbac.authorization.k8s.io/ingress-nginx created
+clusterrole.rbac.authorization.k8s.io/ingress-nginx-admission created
+rolebinding.rbac.authorization.k8s.io/ingress-nginx created
+rolebinding.rbac.authorization.k8s.io/ingress-nginx-admission created
+clusterrolebinding.rbac.authorization.k8s.io/ingress-nginx created
+clusterrolebinding.rbac.authorization.k8s.io/ingress-nginx-admission created
+configmap/ingress-nginx-controller created
+service/ingress-nginx-controller created
+service/ingress-nginx-controller-admission created
+deployment.apps/ingress-nginx-controller created
+job.batch/ingress-nginx-admission-create created
+job.batch/ingress-nginx-admission-patch created
+ingressclass.networking.k8s.io/nginx created
+validatingwebhookconfiguration.admissionregistration.k8s.io/ingress-nginx-admission created
+Release "redis" does not exist. Installing it now.
+NAME: redis
+LAST DEPLOYED: Sat Dec 26 19:25:37 2026
+NAMESPACE: default
+STATUS: deployed
+REVISION: 1
+TEST SUITE: None
+NOTES:
+CHART NAME: redis
+CHART VERSION: 20.11.4
+APP VERSION: 7.4.2
+
+Did you know there are enterprise versions of the Bitnami catalog? For enhanced secure software supply chain features, unlimited pulls from Docker, LTS support, or application customization, see Bitnami Premium or Tanzu Application Catalog. See https://www.arrow.com/globalecs/na/vendors/bitnami for more information.
+
+** Please be patient while the chart is being deployed **
+
+Redis&reg; can be accessed via port 6379 on the following DNS name from within your cluster:
+
+    redis-master.default.svc.cluster.local
+
+
+
+To connect to your Redis&reg; server:
+
+1. Run a Redis&reg; pod that you can use as a client:
+
+   kubectl run --namespace default redis-client --restart='Never'  --image docker.io/library/redis:7.4-alpine --command -- sleep infinity
+
+   Use the following command to attach to the pod:
+
+   kubectl exec --tty -i redis-client \
+   --namespace default -- bash
+
+2. Connect using the Redis&reg; CLI:
+   redis-cli -h redis-master
+
+To connect to your database from outside the cluster execute the following commands:
+
+    kubectl port-forward --namespace default svc/redis-master 6379:6379 &
+    redis-cli -h 127.0.0.1 -p 6379
+
+WARNING: There are "resources" sections in the chart not set. Using "resourcesPreset" is not recommended for production. For production installations, please set the following values according to your workload needs:
+  - replica.resources
++info https://kubernetes.io/docs/concepts/configuration/manage-resources-containers/
+
+⚠ SECURITY WARNING: Original containers have been substituted. This Helm chart was designed, tested, and validated on multiple platforms using a specific set of Bitnami and Tanzu Application Catalog containers. Substituting other containers is likely to cause degraded security and performance, broken chart features, and missing environment variables.
+
+Substituted images detected:
+  - docker.io/library/redis:7.4-alpine
+
+⚠ SECURITY WARNING: Verifying original container images was skipped. Please note this Helm chart was designed, tested, and validated on multiple platforms using a specific set of Bitnami and Tanzu Application Catalog containers. Substituting other containers is likely to cause degraded security and performance, broken chart features, and missing environment variables.
+Release "monitor" does not exist. Installing it now.
+NAME: monitor
+LAST DEPLOYED: Sat Dec 26 19:25:41 2026
+NAMESPACE: default
+STATUS: deployed
+REVISION: 1
+TEST SUITE: None
+NOTES:
+The Prometheus server can be accessed via port 80 on the following DNS name from within your cluster:
+monitor-prometheus-server.default.svc.cluster.local
+
+
+Get the Prometheus server URL by running these commands in the same shell:
+  export POD_NAME=$(kubectl get pods --namespace default -l "app.kubernetes.io/name=prometheus,app.kubernetes.io/instance=monitor" -o jsonpath="{.items[0].metadata.name}")
+  kubectl --namespace default port-forward $POD_NAME 9090
+#################################################################################
+######   WARNING: Persistence is disabled!!! You will lose your data when   #####
+######            the Server pod is terminated.                             #####
+#################################################################################
+
+
+The Prometheus alertmanager can be accessed via port 9093 on the following DNS name from within your cluster:
+monitor-alertmanager.default.svc.cluster.local
+
+
+Get the Alertmanager URL by running these commands in the same shell:
+  export POD_NAME=$(kubectl get pods --namespace default -l "app.kubernetes.io/name=alertmanager,app.kubernetes.io/instance=monitor" -o jsonpath="{.items[0].metadata.name}")
+  kubectl --namespace default port-forward $POD_NAME 9093
+#################################################################################
+######   WARNING: Persistence is disabled!!! You will lose your data when   #####
+######            the AlertManager pod is terminated.                       #####
+#################################################################################
+
+
+
+For more information on running Prometheus, visit:
+https://prometheus.io/
+configmap/dashboards created
+configmap/provisioning created
+deployment.apps/grafana created
+service/grafana created
+Waiting for deployment "ingress-nginx-controller" rollout to finish: 0 of 1 updated replicas are available...
+deployment "ingress-nginx-controller" successfully rolled out
+configmap/pulse created
+deployment.apps/pulse created
+service/pulse created
+ingress.networking.k8s.io/pulse created
+horizontalpodautoscaler.autoscaling/pulse created
+deployment.apps/pulse restarted
+deployment "redis-master" successfully rolled out
+Waiting for deployment "pulse" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "pulse" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "pulse" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "pulse" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "pulse" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "pulse" rollout to finish: 1 old replicas are pending termination...
+Waiting for deployment "pulse" rollout to finish: 1 old replicas are pending termination...
+deployment "pulse" successfully rolled out
+Waiting for deployment "monitor-prometheus-server" rollout to finish: 0 of 1 updated replicas are available...
+deployment "monitor-prometheus-server" successfully rolled out
+deployment "grafana" successfully rolled out
+deployment "metrics-server" successfully rolled out
+NAME                                             READY   STATUS    RESTARTS   AGE   IP            NODE                      NOMINATED NODE   READINESS GATES
+pod/grafana-685589c8b5-2dw82                     1/1     Running   0          32s   10.244.0.12   pulse-lab-control-plane   <none>           <none>
+pod/monitor-alertmanager-0                       1/1     Running   0          33s   10.244.0.11   pulse-lab-control-plane   <none>           <none>
+pod/monitor-prometheus-server-6c45587bc8-52cx6   1/1     Running   0          33s   10.244.0.10   pulse-lab-control-plane   <none>           <none>
+pod/pulse-646655f894-m9q6s                       1/1     Running   0          22s   10.244.0.15   pulse-lab-control-plane   <none>           <none>
+pod/pulse-646655f894-qv6jv                       1/1     Running   0          22s   10.244.0.16   pulse-lab-control-plane   <none>           <none>
+pod/redis-master-f4589975c-7bctn                 1/1     Running   0          34s   10.244.0.9    pulse-lab-control-plane   <none>           <none>
+pod/steady                                       1/1     Running   0          20s   10.244.0.17   pulse-lab-control-plane   <none>           <none>
+
+NAME                                    TYPE        CLUSTER-IP      EXTERNAL-IP   PORT(S)    AGE     SELECTOR
+service/grafana                         ClusterIP   10.96.141.163   <none>        3000/TCP   32s     app=grafana
+service/kubernetes                      ClusterIP   10.96.0.1       <none>        443/TCP    3m25s   <none>
+service/monitor-alertmanager            ClusterIP   10.96.180.66    <none>        9093/TCP   33s     app.kubernetes.io/instance=monitor,app.kubernetes.io/name=alertmanager
+service/monitor-alertmanager-headless   ClusterIP   None            <none>        9093/TCP   33s     app.kubernetes.io/instance=monitor,app.kubernetes.io/name=alertmanager
+service/monitor-prometheus-server       ClusterIP   10.96.155.216   <none>        80/TCP     33s     app.kubernetes.io/component=server,app.kubernetes.io/instance=monitor,app.kubernetes.io/name=prometheus
+service/pulse                           ClusterIP   10.96.22.212    <none>        8080/TCP   22s     app=pulse
+service/redis-headless                  ClusterIP   None            <none>        6379/TCP   35s     app.kubernetes.io/instance=redis,app.kubernetes.io/name=redis
+service/redis-master                    ClusterIP   10.96.227.184   <none>        6379/TCP   35s     app.kubernetes.io/component=master,app.kubernetes.io/instance=redis,app.kubernetes.io/name=redis
+
+NAME                              CLASS   HOSTS         ADDRESS   PORTS   AGE
+ingress.networking.k8s.io/pulse   nginx   pulse.local             80      22s
+
+NAME                                        REFERENCE          TARGETS              MINPODS   MAXPODS   REPLICAS   AGE
+horizontalpodautoscaler.autoscaling/pulse   Deployment/pulse   cpu: <unknown>/70%   2         5         2          22s
+NAME   	NAMESPACE	REVISION	UPDATED                              	STATUS  	CHART             	APP VERSION
+monitor	default  	1       	2026-12-26 19:25:41.095913 +0500 +05 	deployed	prometheus-27.32.0	v3.5.0     
+redis  	default  	1       	2026-12-26 19:25:37.5841522 +0500 +05	deployed	redis-20.11.4     	7.4.2      
+maxmemory-policy
+volatile-lru

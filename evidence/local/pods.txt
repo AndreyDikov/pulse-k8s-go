@@ -1,0 +1,16 @@
+NAME                                             READY   STATUS    RESTARTS   AGE   IP            NODE                      NOMINATED NODE   READINESS GATES
+pod/grafana-685589c8b5-2dw82                     1/1     Running   0          60s   10.244.0.12   pulse-lab-control-plane   <none>           <none>
+pod/monitor-alertmanager-0                       1/1     Running   0          61s   10.244.0.11   pulse-lab-control-plane   <none>           <none>
+pod/monitor-prometheus-server-6c45587bc8-52cx6   1/1     Running   0          61s   10.244.0.10   pulse-lab-control-plane   <none>           <none>
+pod/pulse-646655f894-6jppr                       1/1     Running   0          20s   10.244.0.19   pulse-lab-control-plane   <none>           <none>
+pod/pulse-646655f894-m9q6s                       1/1     Running   0          50s   10.244.0.15   pulse-lab-control-plane   <none>           <none>
+pod/pulse-646655f894-qv6jv                       1/1     Running   0          50s   10.244.0.16   pulse-lab-control-plane   <none>           <none>
+pod/pulse-646655f894-vbzzz                       1/1     Running   0          20s   10.244.0.18   pulse-lab-control-plane   <none>           <none>
+pod/redis-master-f4589975c-7bctn                 1/1     Running   0          62s   10.244.0.9    pulse-lab-control-plane   <none>           <none>
+pod/steady                                       1/1     Running   0          48s   10.244.0.17   pulse-lab-control-plane   <none>           <none>
+
+NAME                              CLASS   HOSTS         ADDRESS        PORTS   AGE
+ingress.networking.k8s.io/pulse   nginx   pulse.local   10.96.63.249   80      50s
+
+NAME                                        REFERENCE          TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+horizontalpodautoscaler.autoscaling/pulse   Deployment/pulse   cpu: 478%/70%   2         5         4          50s

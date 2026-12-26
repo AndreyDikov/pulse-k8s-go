@@ -17,6 +17,7 @@ jobs:
           cache: false
       - name: Go tests
         run: |
+          if [ -d evidence ]; then mv evidence "$RUNNER_TEMP/original-evidence"; fi
           mkdir -p evidence
           go mod tidy
           cp go.mod go.sum evidence/

@@ -1,0 +1,5 @@
+PASS negative RPS -> 400
+{"event": {"timestamp": "2026-12-01T00:00:00Z", "cpu": 37, "rps": 800}, "previous": 50, "forecast_rps": 500, "rolling_rps": 506.2, "sigma": 10, "z_score": 30, "anomaly": true, "ready": true}
+PASS 50 samples + spike
+PASS cache hit, bypass, invalidation
+PASS 100 parallel submissions, consistent final window

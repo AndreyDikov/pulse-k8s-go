@@ -1,0 +1,28 @@
+File: server
+Build ID: a5d37164d1a72eefb8837b318e619dce23846486
+Type: cpu
+Time: 2026-12-26 14:24:40 UTC
+Duration: 15s, Total samples = 370ms ( 2.47%)
+Showing nodes accounting for 320ms, 86.49% of 370ms total
+Showing top 20 nodes out of 132
+      flat  flat%   sum%        cum   cum%
+     100ms 27.03% 27.03%      100ms 27.03%  internal/runtime/syscall.Syscall6
+      30ms  8.11% 35.14%       30ms  8.11%  runtime.futex
+      20ms  5.41% 40.54%       40ms 10.81%  github.com/redis/go-redis/v9/internal/proto.(*Reader).ReadReply
+      10ms  2.70% 43.24%       10ms  2.70%  encoding/json.(*decodeState).rescanLiteral
+      10ms  2.70% 45.95%       10ms  2.70%  github.com/prometheus/client_golang/prometheus.NewTimer (inline)
+      10ms  2.70% 48.65%       50ms 13.51%  github.com/redis/go-redis/v9.(*Cmd).readReply
+      10ms  2.70% 51.35%      110ms 29.73%  github.com/redis/go-redis/v9.(*baseClient)._process.func1
+      10ms  2.70% 54.05%       10ms  2.70%  github.com/redis/go-redis/v9.writeCmd
+      10ms  2.70% 56.76%       10ms  2.70%  github.com/redis/go-redis/v9/internal/proto.replyLen
+      10ms  2.70% 59.46%       20ms  5.41%  internal/poll.runtime_pollSetDeadline
+      10ms  2.70% 62.16%       10ms  2.70%  internal/sync.(*HashTrieMap[go.shape.interface {},go.shape.interface {}]).Load
+      10ms  2.70% 64.86%       10ms  2.70%  internal/sync.(*Mutex).Lock (inline)
+      10ms  2.70% 67.57%      200ms 54.05%  net/http.(*conn).serve
+      10ms  2.70% 70.27%       50ms 13.51%  net/http.readRequest
+      10ms  2.70% 72.97%       10ms  2.70%  runtime.(*timers).check
+      10ms  2.70% 75.68%       10ms  2.70%  runtime.lock2
+      10ms  2.70% 78.38%       10ms  2.70%  runtime.mallocgcSmallScanNoHeader
+      10ms  2.70% 81.08%       10ms  2.70%  runtime.mallocgcTiny
+      10ms  2.70% 83.78%       10ms  2.70%  runtime.mapassign_faststr
+      10ms  2.70% 86.49%       10ms  2.70%  runtime.nanotime1
