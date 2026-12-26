@@ -2,6 +2,8 @@
 set -euo pipefail
 mkdir -p evidence .cache
 export KUBECONFIG="$PWD/.cache/kubeconfig"
+docker build -t pulse:v1 . &
+build_pid=$!
 if ! kind get clusters | grep -qx pulse-lab; then
   kind create cluster --name pulse-lab --image kindest/node:v1.33.1 --wait 2m
 fi
@@ -13,12 +15,15 @@ helm upgrade --install redis https://charts.bitnami.com/bitnami/redis-20.11.4.tg
 helm upgrade --install monitor https://github.com/prometheus-community/helm-charts/releases/download/prometheus-27.32.0/prometheus-27.32.0.tgz -f monitoring/prom.yaml
 kubectl create configmap dashboards --from-file=monitoring/traffic.json --from-file=monitoring/anomalies.json --dry-run=client -o yaml | kubectl apply -f -
 kubectl apply -f monitoring/grafana.yaml
-docker build -t pulse:v1 .
+wait "$build_pid"
 docker image inspect pulse:v1 --format 'image_bytes={{.Size}}'
 kind load docker-image pulse:v1 --name pulse-lab
 kubectl rollout status -n ingress-nginx deploy/ingress-nginx-controller --timeout=240s
-kubectl wait --for=condition=complete -n ingress-nginx job/ingress-nginx-admission-patch --timeout=120s
-kubectl apply -f k8s/app.yaml
+for attempt in {1..12}; do
+  if kubectl apply -f k8s/app.yaml; then break; fi
+  if [[ $attempt == 12 ]]; then exit 1; fi
+  sleep 5
+done
 kubectl rollout restart deploy/pulse
 for dep in redis-master pulse monitor-prometheus-server grafana; do
   kubectl rollout status deploy/$dep --timeout=240s

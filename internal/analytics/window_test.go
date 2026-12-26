@@ -39,6 +39,7 @@ func TestSynthetic(t *testing.T) {
 	rng := rand.New(rand.NewSource(42))
 	var stream []float64
 	var tp, fp, tn, fn, hit int
+	var strictTP, strictFP int
 	var ape float64
 	const total = 10000
 	for i := 0; i < N+total; i++ {
@@ -53,6 +54,14 @@ func TestSynthetic(t *testing.T) {
 			continue
 		}
 		e := math.Abs(x-r.Forecast) / x
+		// Compare a stricter threshold on exactly the same observations.
+		if r.Z != nil && math.Abs(*r.Z) > 3 {
+			if spike {
+				strictTP++
+			} else {
+				strictFP++
+			}
+		}
 		ape += e
 		if e <= 0.10 {
 			hit++
@@ -69,6 +78,7 @@ func TestSynthetic(t *testing.T) {
 		}
 	}
 	fpr := 100 * float64(fp) / float64(fp+tn)
+	t.Logf("comparison only: |z|>3 TP=%d FP=%d FN=%d precision=%.3f%% recall=%.3f%%", strictTP, strictFP, tp+fn-strictTP, 100*float64(strictTP)/float64(strictTP+strictFP), 100*float64(strictTP)/float64(tp+fn))
 	t.Logf("seed=42 n=%d TP=%d FP=%d TN=%d FN=%d FPR=%.3f%% precision=%.3f%% recall=%.3f%% accuracy=%.3f%% hit10=%.3f%% MAPE=%.3f%%", total, tp, fp, tn, fn, fpr, 100*float64(tp)/float64(tp+fp), 100*float64(tp)/float64(tp+fn), 100*float64(tp+tn)/total, 100*float64(hit)/total, 100*ape/total)
 	if fpr >= 10 || hit <= 7000 || tp+tn <= 7000 || tp*10 <= 7*(tp+fn) {
 		t.Fail()

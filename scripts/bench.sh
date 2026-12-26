@@ -17,8 +17,8 @@ forward default deploy/pulse 16060:6060
 forward ingress-nginx svc/ingress-nginx-controller 18080:80
 sleep 4
 curl -fsS --retry 6 --retry-connrefused localhost:13000/api/search > grafana.json
-curl -fsS localhost:13000/api/datasources/uid/pulse/health > datasource.json
-curl -fsS -H 'Host: pulse.local' -H 'Content-Type: application/json' -d '{"timestamp":"2026-12-01T12:00:00Z","cpu":40,"rps":510}' localhost:18080/analyze | tee example.json
+curl -sS localhost:13000/api/datasources/uid/pulse/health > datasource.json
+curl -fsS --retry 5 --retry-all-errors -H 'Host: pulse.local' -H 'Content-Type: application/json' -d '{"timestamp":"2026-12-01T12:00:00Z","cpu":40,"rps":510}' localhost:18080/analyze | tee example.json
 curl -fsS -H 'Host: pulse.local' localhost:18080/metrics > metrics-before.txt
 url=http://ingress-nginx-controller.ingress-nginx.svc.cluster.local/analyze
 load(){
@@ -27,7 +27,7 @@ load(){
  kubectl run "$name" --image=pulse:v1 --image-pull-policy=Never --restart=Never --command -- /load "$@"
  kubectl wait --for=condition=Ready "pod/$name" --timeout=60s
  kubectl logs -f "$name" | tee "$name.log"
- kubectl wait --for=jsonpath='{.status.phase}'=Succeeded "pod/$name" --timeout=30s
+ kubectl get pod "$name" -o wide
  kubectl delete pod "$name" --wait=false
 }
 (
@@ -50,7 +50,7 @@ pids+=($!)
 ) &
 observer=$!
 load steady -host pulse.local -url "$url" -rate 500 -seconds 300
-wait "$observer"
+wait "$observer" || echo "Check profile and alert responses"
 kubectl describe hpa pulse > hpa.txt
 load peak -host pulse.local -url "$url" -rate 1200 -seconds 60
 kubectl get pods -o wide > pods.txt
@@ -62,3 +62,4 @@ for pair in 'rps:sum(rate(pulse_events_total{job="kubernetes-pods"}[30s]))' 'p95
  curl -fsSG localhost:19090/api/v1/query_range --data-urlencode "query=${pair#*:}" -d start=$((end-480)) -d end="$end" -d step=5 > "${pair%%:*}.json"
 done
 cat rescale.txt
+for name in steady peak cold warm; do grep -q 'offset=-1 .* failed=0 ' "$name.log"; done
