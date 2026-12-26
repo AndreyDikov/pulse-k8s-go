@@ -2,7 +2,7 @@
 
 Учебный сервис на Go для потоковой аналитики одного источника метрик. Все реплики читают общее окно из Redis. Проект включает стенд Kind с NGINX Ingress, CPU HPA, Prometheus, Alertmanager и Grafana, а также облегчённый вариант в Docker Compose.
 
-[Отчёт](docs/Pulse-report.pdf) · [Слайды](docs/Pulse-slides.pdf) · [Протоколы](evidence/) · [Проверка в GitHub Actions](../../actions/workflows/kind.yml)
+[Отчёт](docs/Pulse-report.pdf) · [Презентация PowerPoint](docs/Pulse-slides.pptx) · [Протоколы](evidence/) · [Проверка в GitHub Actions](../../actions/workflows/kind.yml)
 
 [15 скриншотов с пояснениями в PDF](docs/Pulse-screenshots.pdf) · [Отдельные изображения в PNG](docs/screenshots/)
 
