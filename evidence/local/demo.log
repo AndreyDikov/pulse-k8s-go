@@ -1,0 +1,19 @@
+start=2026-12-26T15:26:43.043366318Z url=http://ingress-nginx-controller.ingress-nginx.svc.cluster.local/analyze host=pulse.local get=false target=500 seconds=165
+offset=0 elapsed=10.000 n=5000 failed=0 good_rps=500.00 avg_ms=1.588 p50_ms=1.259 p95_ms=3.121 p99_ms=4.548 max_ms=37.353 anomalies=25 hits=0
+offset=10 elapsed=10.000 n=5000 failed=0 good_rps=500.00 avg_ms=2.767 p50_ms=1.714 p95_ms=8.030 p99_ms=22.811 max_ms=74.391 anomalies=25 hits=0
+offset=20 elapsed=10.000 n=5000 failed=0 good_rps=500.00 avg_ms=1.291 p50_ms=1.049 p95_ms=2.707 p99_ms=3.570 max_ms=7.787 anomalies=25 hits=0
+offset=30 elapsed=10.000 n=5000 failed=0 good_rps=500.00 avg_ms=1.406 p50_ms=1.162 p95_ms=2.830 p99_ms=3.505 max_ms=6.701 anomalies=25 hits=0
+offset=40 elapsed=10.000 n=5000 failed=0 good_rps=500.00 avg_ms=1.234 p50_ms=0.999 p95_ms=2.630 p99_ms=3.269 max_ms=13.260 anomalies=25 hits=0
+offset=50 elapsed=10.000 n=5000 failed=0 good_rps=500.00 avg_ms=1.729 p50_ms=1.214 p95_ms=3.644 p99_ms=9.652 max_ms=47.859 anomalies=25 hits=0
+offset=60 elapsed=10.000 n=5000 failed=0 good_rps=500.00 avg_ms=1.980 p50_ms=1.765 p95_ms=3.510 p99_ms=5.467 max_ms=26.056 anomalies=25 hits=0
+offset=70 elapsed=10.000 n=5000 failed=0 good_rps=500.00 avg_ms=1.336 p50_ms=1.155 p95_ms=2.601 p99_ms=3.401 max_ms=9.611 anomalies=25 hits=0
+offset=80 elapsed=10.000 n=5000 failed=0 good_rps=500.00 avg_ms=1.352 p50_ms=1.037 p95_ms=2.934 p99_ms=3.688 max_ms=8.624 anomalies=25 hits=0
+offset=90 elapsed=10.000 n=5000 failed=0 good_rps=500.00 avg_ms=1.273 p50_ms=1.082 p95_ms=2.543 p99_ms=3.130 max_ms=5.114 anomalies=25 hits=0
+offset=100 elapsed=10.000 n=5000 failed=0 good_rps=500.00 avg_ms=1.306 p50_ms=1.145 p95_ms=2.526 p99_ms=3.263 max_ms=9.014 anomalies=25 hits=0
+offset=110 elapsed=10.000 n=5000 failed=0 good_rps=500.00 avg_ms=1.127 p50_ms=0.935 p95_ms=2.340 p99_ms=2.979 max_ms=6.260 anomalies=25 hits=0
+offset=120 elapsed=10.000 n=5000 failed=0 good_rps=500.00 avg_ms=1.202 p50_ms=0.972 p95_ms=2.502 p99_ms=3.301 max_ms=7.591 anomalies=25 hits=0
+offset=130 elapsed=10.000 n=5000 failed=0 good_rps=500.00 avg_ms=1.436 p50_ms=1.224 p95_ms=3.031 p99_ms=3.739 max_ms=6.263 anomalies=25 hits=0
+offset=140 elapsed=10.000 n=5000 failed=0 good_rps=500.00 avg_ms=1.318 p50_ms=0.974 p95_ms=2.773 p99_ms=3.519 max_ms=24.626 anomalies=25 hits=0
+offset=150 elapsed=10.000 n=5000 failed=0 good_rps=500.00 avg_ms=1.253 p50_ms=0.944 p95_ms=2.763 p99_ms=3.462 max_ms=8.906 anomalies=25 hits=0
+offset=160 elapsed=5.000 n=2500 failed=0 good_rps=500.00 avg_ms=1.232 p50_ms=0.991 p95_ms=2.556 p99_ms=3.112 max_ms=4.723 anomalies=13 hits=0
+offset=-1 elapsed=165.001 n=82500 failed=0 good_rps=500.00 avg_ms=1.467 p50_ms=1.133 p95_ms=2.990 p99_ms=4.775 max_ms=74.391 anomalies=413 hits=0

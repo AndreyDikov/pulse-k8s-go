@@ -4,6 +4,10 @@
 
 [Отчёт](docs/Pulse-report.pdf) · [Слайды](docs/Pulse-slides.pdf) · [Протоколы](evidence/) · [Проверка в GitHub Actions](../../actions/workflows/kind.yml)
 
+[15 скриншотов с пояснениями в PDF](docs/Pulse-screenshots.pdf) · [Отдельные изображения в PNG](docs/screenshots/)
+
+На дашбордах Grafana показан основной эксперимент 26 декабря 2026 года с 14:25 до 14:35 UTC. Для демонстрации активной тревоги и состояния подов выполнен дополнительный прогон с 15:26 UTC. Его итог хранится в [demo.log](evidence/local/demo.log). Терминальные снимки сделаны в xterm.js по фактическому выводу PowerShell. Команды Get-Content читают сохранённые журналы, а kubectl и Helm обращаются к работающему кластеру.
+
 ## Результаты
 
 | Проверка | Результат |
