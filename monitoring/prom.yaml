@@ -1,0 +1,35 @@
+server:
+  image:
+    repository: docker.io/prom/prometheus
+    tag: v3.5.0
+  persistentVolume: {enabled: false}
+  global:
+    scrape_interval: 5s
+    scrape_timeout: 4s
+    evaluation_interval: 5s
+  retention: 6h
+  resources:
+    requests: {cpu: 100m, memory: 192Mi}
+    limits: {cpu: "1", memory: 512Mi}
+configmapReload:
+  prometheus:
+    enabled: false
+alertmanager:
+  enabled: true
+  persistence: {enabled: false}
+  image:
+    repository: docker.io/prom/alertmanager
+    tag: v0.28.1
+kube-state-metrics: {enabled: false}
+prometheus-node-exporter: {enabled: false}
+prometheus-pushgateway: {enabled: false}
+serverFiles:
+  alerting_rules.yml:
+    groups:
+      - name: pulse
+        rules:
+          - alert: PulseAnomalyBurst
+            expr: sum(increase(pulse_anomalies_total{job="kubernetes-pods"}[1m])) > 5
+            labels: {severity: warning}
+            annotations:
+              summary: "Более пяти аномалий RPS за минуту"

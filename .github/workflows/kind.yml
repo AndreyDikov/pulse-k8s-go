@@ -1,0 +1,41 @@
+name: Pulse Kind
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  experiment:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version: '1.25.x'
+          cache: false
+      - name: Go tests
+        run: |
+          mkdir -p evidence
+          go mod tidy
+          cp go.mod go.sum evidence/
+          gofmt -w cmd internal
+          go vet ./...
+          go test -race -v ./... | tee evidence/tests.log
+      - name: Kind and Helm
+        run: |
+          curl -fsSL --retry 3 https://kind.sigs.k8s.io/dl/v0.29.0/kind-linux-amd64 -o kind-linux
+          sudo install kind-linux /usr/local/bin/kind
+          curl -fsSL --retry 3 https://get.helm.sh/helm-v3.18.6-linux-amd64.tar.gz | tar xz
+          sudo install linux-amd64/helm /usr/local/bin/helm
+          bash scripts/deploy.sh 2>&1 | tee evidence/deploy.log
+      - name: Measure
+        run: bash scripts/bench.sh
+      - if: always()
+        run: |
+          export KUBECONFIG="$PWD/.cache/kubeconfig"
+          kubectl get pods -A || true
+          kubectl get events -A | tail -40 || true
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: measurements
+          path: evidence/

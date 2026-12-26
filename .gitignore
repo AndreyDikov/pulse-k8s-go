@@ -1,0 +1,8 @@
+/server
+/load
+*.exe
+*.prof
+.cache/
+.kube/
+*.tgz
+*.tmp

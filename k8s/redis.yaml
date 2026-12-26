@@ -1,0 +1,31 @@
+architecture: standalone
+global:
+  security:
+    allowInsecureImages: true
+image:
+  registry: docker.io
+  repository: library/redis
+  tag: 7.4-alpine
+auth:
+  enabled: false
+master:
+  kind: Deployment
+  persistence: {enabled: false}
+  command: [redis-server]
+  args: ["--save", "", "--appendonly", "no", "--maxmemory", "64mb", "--maxmemory-policy", "volatile-lru"]
+  podSecurityContext:
+    fsGroup: 999
+  containerSecurityContext:
+    runAsUser: 999
+    runAsGroup: 999
+  livenessProbe: {enabled: false}
+  readinessProbe: {enabled: false}
+  customReadinessProbe:
+    exec: {command: [redis-cli, ping]}
+    periodSeconds: 3
+  customLivenessProbe:
+    exec: {command: [redis-cli, ping]}
+    periodSeconds: 10
+  resources:
+    requests: {cpu: 50m, memory: 64Mi}
+    limits: {cpu: "1", memory: 128Mi}
